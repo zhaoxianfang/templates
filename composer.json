@@ -1,0 +1,49 @@
+{
+  "name": "zxf/templates",
+  "description": "把数据展示到预设网页模版中展示",
+  "type": "library",
+  "keywords": ["template", "date", "display", "render", "zxf" ,"laravel"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "zxf",
+      "email": "zxf@example.com",
+      "homepage": "https://yoc.cn"
+    }
+  ],
+  "require": {
+    "php": "^8.1"
+  },
+  "require-dev": {
+  },
+  "autoload": {
+    "psr-4": {
+      "zxf\\DataToTemplate\\": "src/Template/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "zxf\\Security\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "zxf\\Template\\Providers\\TemplateServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "post-autoload-dump": [
+    ]
+  }
+}
