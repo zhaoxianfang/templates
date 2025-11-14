@@ -21,7 +21,7 @@ class TemplateServiceProvider extends ServiceProvider
         // 加载视图（不发布，直接从包内访问）
         $this->loadViewsFrom(__DIR__ . '/../../Resources/views', 'templates');
 
-        // 把 zxf/security 添加到 about 命令中
+        // 把 zxf/templates 添加到 about 命令中
         AboutCommand::add('Extend', [
             'zxf/templates' => fn () => InstalledVersions::getPrettyVersion('zxf/templates'),
         ]);
